@@ -1,0 +1,13 @@
+# C++
+build/
+*.o
+*.out
+*.exe
+*.a
+*.so
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
